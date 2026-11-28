@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.env
+.env.*
+*.log
+*.bak
+*.backup
+*.tmp
+.DS_Store
+Thumbs.db

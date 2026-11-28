@@ -1,0 +1,1192 @@
+@media (max-width: 768px) {
+  .startup-content h1 {
+    letter-spacing: 3px;
+  }
+
+  .startup-content h2 {
+    font-size: 18px;
+  }
+}
+
+@media (max-width: 480px) {
+  .startup-content h1 {
+    letter-spacing: 2px;
+  }
+
+  .startup-status {
+    font-size: 12px;
+    padding: 10px 15px;
+  }
+}
+
+/* LARGE DESKTOP */
+
+@media (min-width: 1700px) {
+  .nav-links {
+    gap: 22px;
+  }
+
+  .nav-links > a {
+    font-size: 13px;
+  }
+}
+
+/* LAPTOP AND TABLET NAVIGATION */
+
+@media (max-width: 1280px) {
+  .navbar-inner {
+    padding: 12px 5%;
+    min-height: 80px;
+  }
+
+  .menu-toggle {
+    display: block;
+  }
+
+  .navbar-inner {
+    position: relative;
+  }
+
+  .nav-links {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+
+    display: none;
+    flex-direction: column;
+    align-items: stretch;
+
+    background: var(--background);
+    padding: 20px 5%;
+    gap: 0;
+
+    max-height: 70vh;
+    overflow-y: auto;
+
+    border-top: 1px solid var(--border);
+    box-shadow: 0 15px 25px rgba(0, 0, 0, 0.1);
+  }
+
+  .nav-links.nav-open {
+    display: flex;
+  }
+
+  .nav-links > a {
+    font-size: 14px;
+    padding: 13px 5px;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .nav-links > a::after {
+    display: none;
+  }
+
+  .nav-links .nav-active {
+    color: #92713e;
+  }
+
+  .nav-links .nav-book-button {
+    margin-top: 15px;
+    text-align: center;
+  }
+}
+
+/* TABLET */
+
+@media (max-width: 1024px) {
+  .booking-form {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .booking-submit {
+    grid-column: 1 / -1;
+  }
+
+  .hero-section {
+    height: 70vh;
+  }
+
+  .hero-content h1 {
+    font-size: clamp(42px, 7vw, 70px);
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 768px) {
+  .top-bar {
+    padding: 9px 4%;
+  }
+
+  .resort-location {
+    display: none;
+  }
+
+  .top-bar-inner {
+    justify-content: center;
+  }
+
+  .top-contact {
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    font-size: 11px;
+  }
+
+  .navbar-inner {
+    min-height: 70px;
+  }
+
+  .navbar-logo img {
+    width: 90px;
+    max-height: 55px;
+  }
+
+  .hero-section {
+    height: 65vh;
+    min-height: 430px;
+  }
+
+  .hero-content {
+    width: 80%;
+  }
+
+  .hero-content h1 {
+    font-size: clamp(32px, 7vw, 55px);
+  }
+
+  .hero-eyebrow {
+    font-size: 10px;
+    letter-spacing: 4px;
+    margin-bottom: 18px;
+  }
+
+  .hero-content p {
+    font-size: 14px;
+    margin-top: 18px;
+  }
+
+  .hero-book-button {
+    padding: 14px 27px;
+    font-size: 11px;
+    margin-top: 25px;
+  }
+
+  .slider-arrow {
+    width: 34px;
+    height: 34px;
+    font-size: 12px;
+  }
+
+  .slider-previous {
+    left: 9px;
+  }
+
+  .slider-next {
+    right: 9px;
+  }
+
+  .slider-dots {
+    bottom: 22px;
+  }
+
+  .hero-scroll {
+    display: none;
+  }
+
+  .booking-section {
+    padding: 25px 4%;
+  }
+
+  .booking-container {
+    padding: 20px;
+  }
+
+  .booking-heading h2 {
+    font-size: 27px;
+  }
+}
+
+/* SMALL MOBILE */
+
+@media (max-width: 480px) {
+  .top-contact {
+    font-size: 10px;
+  }
+
+  .top-contact a:last-child,
+  .contact-separator {
+    display: none;
+  }
+
+  .hero-section {
+    height: 60vh;
+    min-height: 390px;
+  }
+
+  .hero-content h1 {
+    font-size: 34px;
+  }
+
+  .hero-content p {
+    font-size: 12px;
+  }
+
+  .booking-form {
+    grid-template-columns: 1fr;
+    gap: 17px;
+  }
+
+  .booking-container {
+    padding: 18px;
+  }
+
+  .booking-field input,
+  .booking-field select {
+    font-size: 16px;
+  }
+
+  .booking-submit {
+    width: 100%;
+  }
+}
+
+/* ========================================
+   ROOMS RESPONSIVE DESIGN
+======================================== */
+
+/* TABLET AND SMALL LAPTOP */
+
+@media (max-width: 1024px) {
+  .rooms-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+  }
+
+  .rooms-section {
+    padding: 65px 5%;
+  }
+
+  .room-image {
+    height: 240px;
+  }
+}
+
+/* MOBILE DEVICES */
+
+@media (max-width: 600px) {
+  .rooms-grid {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  .rooms-section {
+    padding: 45px 4%;
+  }
+
+  .room-image {
+    height: 230px;
+  }
+
+  .room-content {
+    padding: 22px;
+  }
+
+  .room-content h3 {
+    font-size: 25px;
+  }
+
+  .section-heading {
+    margin-bottom: 30px;
+  }
+
+  .room-specifications {
+    gap: 15px;
+  }
+
+  .room-button {
+    font-size: 12px;
+  }
+}
+
+/* SMALL MOBILE DEVICES */
+
+@media (max-width: 375px) {
+  .room-image {
+    height: 200px;
+  }
+
+  .room-content {
+    padding: 18px;
+  }
+
+  .room-content h3 {
+    font-size: 23px;
+  }
+
+  .section-heading h2 {
+    font-size: 27px;
+  }
+
+  .room-size-badge {
+    font-size: 10px;
+    padding: 7px 10px;
+  }
+}
+
+/* ==================================================
+   DNC SHEVAROYS RESORTS & SPA
+   PREMIUM RESPONSIVE DESIGN SYSTEM
+================================================== */
+
+/* GENERAL RESPONSIVE ROOM GRID */
+
+.rooms-grid,
+.premium-room-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 28px;
+  align-items: stretch;
+}
+
+.rooms-grid > *,
+.premium-room-grid > * {
+  min-width: 0;
+}
+
+.luxury-room-card {
+  min-width: 0;
+  max-width: 100%;
+}
+
+.luxury-room-slider {
+  width: 100%;
+  max-width: 100%;
+}
+
+.luxury-room-actions button {
+  min-width: 0;
+}
+
+.luxury-room-content {
+  min-width: 0;
+}
+
+.premium-search-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.premium-search-card {
+  min-width: 0;
+}
+
+.premium-search-card input,
+.premium-search-card select,
+.premium-input-group input,
+.premium-input-group textarea {
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+}
+
+.premium-checkout-grid,
+.premium-final-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.premium-summary-row {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 15px;
+}
+
+.premium-summary-row strong {
+  min-width: 0;
+  text-align: right;
+  overflow-wrap: anywhere;
+}
+
+.premium-summary-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+/* ==================================================
+   EXTRA LARGE DESKTOP
+   1600PX AND ABOVE
+================================================== */
+
+@media (min-width: 1600px) {
+
+  .rooms-grid,
+  .premium-room-grid {
+    gap: 34px;
+  }
+
+  .luxury-room-content {
+    padding: 30px;
+  }
+
+  .luxury-room-slider {
+    aspect-ratio: 16 / 11;
+  }
+
+  .luxury-room-name {
+    font-size: 36px;
+  }
+
+  .luxury-gallery-window {
+    max-width: 1450px;
+  }
+
+  .luxury-modal-image-container {
+    height: 60vh;
+    max-height: 800px;
+  }
+
+}
+
+/* ==================================================
+   STANDARD DESKTOP & LAPTOP
+   1200PX - 1599PX
+================================================== */
+
+@media (min-width: 1200px) and (max-width: 1599px) {
+
+  .rooms-grid,
+  .premium-room-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 26px;
+  }
+
+  .luxury-room-content {
+    padding: 24px;
+  }
+
+  .luxury-room-name {
+    font-size: 30px;
+  }
+
+  .luxury-spec-card {
+    padding: 14px 7px;
+  }
+
+  .luxury-room-actions {
+    gap: 10px;
+  }
+
+}
+
+/* ==================================================
+   SMALL LAPTOP & LANDSCAPE TABLET
+   BELOW 1200PX
+================================================== */
+
+@media (max-width: 1199px) {
+
+  .rooms-grid,
+  .premium-room-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+  }
+
+  .luxury-room-content {
+    padding: 24px;
+  }
+
+  .luxury-room-name {
+    font-size: 30px;
+  }
+
+  .luxury-room-slider {
+    aspect-ratio: 4 / 3;
+  }
+
+  .luxury-room-specifications {
+    gap: 8px;
+  }
+
+  .premium-search-grid {
+    gap: 14px;
+  }
+
+  .luxury-gallery-window {
+    max-width: 1000px;
+  }
+
+  .luxury-modal-image-container {
+    height: 52vh;
+  }
+
+}
+
+/* ==================================================
+   TABLET
+   BELOW 992PX
+================================================== */
+
+@media (max-width: 991px) {
+
+  .rooms-grid,
+  .premium-room-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+  }
+
+  .luxury-room-card {
+    border-radius: 20px;
+  }
+
+  .luxury-room-content {
+    padding: 20px;
+  }
+
+  .luxury-room-name {
+    font-size: 28px;
+  }
+
+  .luxury-room-feature {
+    font-size: 12px;
+  }
+
+  .luxury-spec-card {
+    min-height: 100px;
+    padding: 12px 6px;
+  }
+
+  .luxury-spec-card strong {
+    font-size: 12px;
+  }
+
+  .luxury-spec-card svg {
+    width: 23px;
+    height: 23px;
+  }
+
+  .luxury-room-actions {
+    gap: 8px;
+  }
+
+  .luxury-room-actions button {
+    font-size: 12px;
+    padding: 12px 8px;
+  }
+
+  /* BOOKING */
+
+  .premium-search-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+  }
+
+  .premium-checkout-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 22px;
+  }
+
+  /* FULLSCREEN GALLERY */
+
+  .luxury-gallery-modal {
+    padding: 18px;
+  }
+
+  .luxury-gallery-window {
+    border-radius: 20px;
+  }
+
+  .luxury-modal-header {
+    padding: 20px;
+  }
+
+  .luxury-modal-footer {
+    padding: 20px;
+  }
+
+  .luxury-thumbnail {
+    flex-basis: 100px;
+    height: 70px;
+  }
+
+}
+
+/* ==================================================
+   SMALL TABLETS & LARGE MOBILE
+   BELOW 768PX
+================================================== */
+
+@media (max-width: 767px) {
+
+  .rooms-section,
+  .booking-section {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+
+  .rooms-grid,
+  .premium-room-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+  }
+
+  .luxury-room-card {
+    border-radius: 18px;
+  }
+
+  .luxury-room-content {
+    padding: 16px;
+  }
+
+  .luxury-room-name {
+    font-size: 25px;
+  }
+
+  .luxury-room-subtitle {
+    font-size: 9px;
+    letter-spacing: 1.2px;
+  }
+
+  .luxury-room-feature {
+    min-height: auto;
+    line-height: 1.6;
+  }
+
+  .luxury-room-divider {
+    margin: 16px 0;
+  }
+
+  .luxury-room-specifications {
+    gap: 6px;
+    margin-bottom: 18px;
+  }
+
+  .luxury-spec-card {
+    border-radius: 10px;
+    min-height: 90px;
+    padding: 10px 5px;
+  }
+
+  .luxury-spec-card strong {
+    font-size: 11px;
+  }
+
+  .luxury-spec-card span {
+    font-size: 10px;
+  }
+
+  .luxury-room-actions {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 10px;
+  }
+
+  .luxury-room-actions button {
+    width: 100%;
+    min-height: 44px;
+  }
+
+  /* GALLERY CONTROLS */
+
+  .luxury-room-badge {
+    top: 12px;
+    left: 12px;
+    padding: 7px 10px;
+    font-size: 8px;
+    letter-spacing: 1px;
+  }
+
+  .luxury-image-counter {
+    top: 12px;
+    right: 12px;
+    padding: 6px 10px;
+    font-size: 11px;
+  }
+
+  .luxury-slider-arrow {
+    width: 40px;
+    height: 40px;
+  }
+
+  .luxury-prev {
+    left: 8px;
+  }
+
+  .luxury-next {
+    right: 8px;
+  }
+
+  .luxury-fullscreen-button {
+    bottom: 12px;
+    right: 12px;
+    width: 40px;
+    height: 40px;
+  }
+
+  .luxury-gallery-controls {
+    padding: 10px;
+    gap: 6px;
+  }
+
+  .luxury-autoplay-button,
+  .luxury-gallery-count {
+    font-size: 10px;
+  }
+
+  /* BOOKING */
+
+  .premium-search-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  .premium-search-form {
+    width: 100%;
+  }
+
+  .premium-explore-button {
+    width: 100%;
+    min-height: 50px;
+  }
+
+  .premium-checkout-grid,
+  .premium-final-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 18px;
+  }
+
+  .premium-summary-actions {
+    flex-direction: column;
+  }
+
+  .premium-summary-actions button {
+    width: 100%;
+  }
+
+  /* FULLSCREEN GALLERY */
+
+  .luxury-gallery-modal {
+    padding: 12px;
+  }
+
+  .luxury-gallery-window {
+    border-radius: 16px;
+  }
+
+  .luxury-modal-header {
+    padding: 18px;
+  }
+
+  .luxury-modal-header h2 {
+    font-size: 28px;
+  }
+
+  .luxury-modal-header p {
+    font-size: 12px;
+  }
+
+  .luxury-modal-close {
+    width: 42px;
+    height: 42px;
+  }
+
+  .luxury-modal-image-container {
+    height: 48vh;
+    min-height: 250px;
+  }
+
+  .luxury-modal-arrow {
+    width: 42px;
+    height: 42px;
+    font-size: 16px;
+  }
+
+  .luxury-modal-prev {
+    left: 10px;
+  }
+
+  .luxury-modal-next {
+    right: 10px;
+  }
+
+  .luxury-modal-thumbnails {
+    padding: 12px;
+    gap: 8px;
+  }
+
+  .luxury-thumbnail {
+    flex-basis: 90px;
+    height: 64px;
+    border-radius: 8px;
+  }
+
+  .luxury-modal-footer {
+    padding: 16px;
+  }
+
+}
+
+/* ==================================================
+   MOBILE DEVICES
+   BELOW 576PX
+================================================== */
+
+@media (max-width: 575px) {
+
+  .rooms-grid,
+  .premium-room-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 24px;
+  }
+
+  .rooms-section,
+  .booking-section {
+    padding-left: 12px;
+    padding-right: 12px;
+  }
+
+  .luxury-room-card {
+    border-radius: 20px;
+  }
+
+  .luxury-room-slider {
+    aspect-ratio: 4 / 3;
+  }
+
+  .luxury-room-content {
+    padding: 22px;
+  }
+
+  .luxury-room-name {
+    font-size: 29px;
+  }
+
+  .luxury-room-subtitle {
+    font-size: 10px;
+  }
+
+  .luxury-room-feature {
+    font-size: 13px;
+  }
+
+  .luxury-room-specifications {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 8px;
+  }
+
+  .luxury-spec-card {
+    min-height: 100px;
+    padding: 12px 6px;
+    border-radius: 12px;
+  }
+
+  .luxury-spec-card strong {
+    font-size: 12px;
+  }
+
+  .luxury-spec-card span {
+    font-size: 11px;
+  }
+
+  .luxury-room-actions {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+
+  .luxury-room-actions button {
+    font-size: 12px;
+    min-height: 48px;
+  }
+
+  .luxury-gallery-controls {
+    padding: 12px 14px;
+  }
+
+  .luxury-autoplay-button,
+  .luxury-gallery-count {
+    font-size: 11px;
+  }
+
+  /* BOOKING SEARCH */
+
+  .premium-search-grid {
+    gap: 10px;
+  }
+
+  .premium-search-card {
+    padding: 14px 12px;
+    border-radius: 14px;
+  }
+
+  .premium-search-card label {
+    font-size: 10px;
+  }
+
+  .premium-search-card input,
+  .premium-search-card select {
+    font-size: 16px;
+    min-height: 44px;
+  }
+
+  .premium-input-group input,
+  .premium-input-group textarea {
+    font-size: 16px;
+  }
+
+  .premium-booking-heading h2 {
+    font-size: 30px;
+  }
+
+  .premium-section-header h2 {
+    font-size: 28px;
+  }
+
+  .premium-guest-card,
+  .premium-selected-body,
+  .premium-final-summary {
+    padding: 18px;
+  }
+
+  .premium-selected-image {
+    width: 100%;
+    object-fit: cover;
+  }
+
+  /* FULLSCREEN MOBILE GALLERY */
+
+  .luxury-gallery-modal {
+    padding: 8px;
+  }
+
+  .luxury-gallery-window {
+    border-radius: 14px;
+  }
+
+  .luxury-modal-header {
+    padding: 16px;
+    gap: 12px;
+  }
+
+  .luxury-modal-header h2 {
+    font-size: 26px;
+  }
+
+  .luxury-modal-header span {
+    font-size: 9px;
+    letter-spacing: 2px;
+  }
+
+  .luxury-modal-header p {
+    font-size: 11px;
+  }
+
+  .luxury-modal-image-container {
+    height: 42vh;
+    min-height: 220px;
+  }
+
+  .luxury-modal-image {
+    object-fit: contain;
+  }
+
+  .luxury-modal-thumbnails {
+    gap: 8px;
+    padding: 12px;
+  }
+
+  .luxury-thumbnail {
+    flex-basis: 76px;
+    height: 58px;
+  }
+
+  .luxury-modal-footer {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 14px;
+    padding: 16px;
+  }
+
+  .luxury-modal-footer h3 {
+    font-size: 22px;
+  }
+
+  .luxury-modal-footer .luxury-book-button {
+    width: 100%;
+    min-width: 0;
+    min-height: 48px;
+  }
+
+  #booking,
+  #booking-room-list,
+  #booking-guest-details,
+  #booking-summary,
+  #rooms {
+    scroll-margin-top: 90px;
+  }
+
+}
+
+/* ==================================================
+   SMALL MOBILE DEVICES
+   BELOW 375PX
+================================================== */
+
+@media (max-width: 374px) {
+
+  .rooms-section,
+  .booking-section {
+    padding-left: 8px;
+    padding-right: 8px;
+  }
+
+  .luxury-room-content {
+    padding: 16px;
+  }
+
+  .luxury-room-name {
+    font-size: 26px;
+  }
+
+  .luxury-room-actions {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .luxury-room-specifications {
+    gap: 5px;
+  }
+
+  .luxury-spec-card {
+    padding: 10px 4px;
+  }
+
+  .luxury-spec-card strong {
+    font-size: 11px;
+  }
+
+  .luxury-room-badge {
+    font-size: 8px;
+    padding: 6px 8px;
+  }
+
+  .premium-search-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .premium-search-card {
+    padding: 12px;
+  }
+
+  .luxury-modal-header h2 {
+    font-size: 23px;
+  }
+
+  .luxury-thumbnail {
+    flex-basis: 65px;
+    height: 50px;
+  }
+
+}
+
+/* ==================================================
+   TOUCHSCREEN DEVICE OPTIMIZATION
+================================================== */
+
+@media (hover: none) and (pointer: coarse) {
+
+  .luxury-room-card:hover {
+    transform: none;
+  }
+
+  .luxury-room-card:hover .luxury-slide img {
+    transform: none;
+  }
+
+  .luxury-room-card,
+  .luxury-slide-track {
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  .luxury-slider-arrow,
+  .luxury-fullscreen-button,
+  .luxury-modal-arrow,
+  .luxury-modal-close {
+    min-width: 44px;
+    min-height: 44px;
+  }
+
+  .luxury-slider-dot {
+    min-height: 28px;
+  }
+
+  .luxury-book-button,
+  .luxury-explore-button {
+    min-height: 48px;
+  }
+
+  .luxury-room-slider,
+  .luxury-modal-image-container {
+    touch-action: pan-y;
+  }
+
+}
+
+/* ==================================================
+   MOBILE LANDSCAPE OPTIMIZATION
+================================================== */
+
+@media (max-height: 500px) and (orientation: landscape) {
+
+  .luxury-gallery-modal {
+    padding: 8px;
+  }
+
+  .luxury-modal-header {
+    padding: 12px 16px;
+  }
+
+  .luxury-modal-header h2 {
+    font-size: 24px;
+  }
+
+  .luxury-modal-image-container {
+    height: 60vh;
+    min-height: 180px;
+  }
+
+  .luxury-thumbnail {
+    flex-basis: 70px;
+    height: 48px;
+  }
+
+  .luxury-modal-footer {
+    padding: 12px 16px;
+  }
+
+}
+
+/* ==================================================
+   REDUCED MOTION ACCESSIBILITY
+================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .luxury-room-card,
+  .luxury-slide-track,
+  .luxury-slide img,
+  .luxury-modal-image,
+  .luxury-gallery-window,
+  .premium-room-section,
+  .premium-checkout-grid,
+  .premium-final-summary {
+    animation: none !important;
+    transition: none !important;
+  }
+
+}
+
+/* END OF PREMIUM RESPONSIVE DESIGN */

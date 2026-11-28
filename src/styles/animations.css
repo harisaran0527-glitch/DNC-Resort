@@ -1,0 +1,279 @@
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.startup-content {
+  animation: fadeInUp 0.8s ease-out;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes scrollIndicator {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(8px);
+  }
+}
+
+.hero-eyebrow {
+  animation: fadeInUp 0.7s ease both;
+}
+
+.hero-content h1 {
+  animation: fadeInUp 0.9s ease 0.15s both;
+}
+
+.hero-content p {
+  animation: fadeInUp 0.9s ease 0.3s both;
+}
+
+.hero-book-button {
+  animation: fadeInUp 0.9s ease 0.45s both;
+}
+
+.hero-scroll {
+  animation: scrollIndicator 2s infinite;
+}
+
+.nav-links.nav-open {
+  animation: fadeIn 0.25s ease;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* =========================================
+   DNC SHEVAROYS PREMIUM ANIMATIONS
+========================================= */
+
+/* SMOOTH CARD ENTRY */
+
+@keyframes luxuryCardReveal {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.luxury-room-card {
+  animation: luxuryCardReveal 0.8s ease both;
+}
+
+.rooms-grid > .luxury-room-card:nth-child(2) {
+  animation-delay: 0.08s;
+}
+
+.rooms-grid > .luxury-room-card:nth-child(3) {
+  animation-delay: 0.16s;
+}
+
+.rooms-grid > .luxury-room-card:nth-child(4) {
+  animation-delay: 0.24s;
+}
+
+.rooms-grid > .luxury-room-card:nth-child(5) {
+  animation-delay: 0.32s;
+}
+
+.rooms-grid > .luxury-room-card:nth-child(6) {
+  animation-delay: 0.40s;
+}
+
+.rooms-grid > .luxury-room-card:nth-child(7) {
+  animation-delay: 0.48s;
+}
+
+.rooms-grid > .luxury-room-card:nth-child(8) {
+  animation-delay: 0.56s;
+}
+
+.rooms-grid > .luxury-room-card:nth-child(9) {
+  animation-delay: 0.64s;
+}
+
+/* CINEMATIC IMAGE SLIDING */
+
+.luxury-slide-track {
+  transition: transform 0.95s
+    cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* FULLSCREEN IMAGE TRANSITION */
+
+@keyframes luxuryImageReveal {
+  from {
+    opacity: 0.35;
+    transform: scale(1.025);
+  }
+
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.luxury-modal-image {
+  animation: luxuryImageReveal 0.65s
+    cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+/* FULLSCREEN GALLERY OPENING */
+
+@keyframes luxuryGalleryOpen {
+  from {
+    opacity: 0;
+    transform: translateY(18px) scale(0.97);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.luxury-gallery-modal[open]
+.luxury-gallery-window {
+  animation: luxuryGalleryOpen 0.45s
+    cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+/* PREMIUM BUTTON SHINE */
+
+.luxury-book-button {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+}
+
+.luxury-book-button::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 60%;
+  height: 100%;
+  pointer-events: none;
+
+  background: linear-gradient(
+    110deg,
+    transparent,
+    rgba(255, 255, 255, 0.18),
+    transparent
+  );
+
+  transform: skewX(-20deg);
+  transition: left 0.7s ease;
+}
+
+.luxury-book-button:hover::before {
+  left: 150%;
+}
+
+/* IMAGE CONTROLS */
+
+.luxury-slider-arrow:active {
+  transform: translateY(-50%) scale(0.92);
+}
+
+.luxury-fullscreen-button:active,
+.luxury-explore-button:active,
+.luxury-book-button:active {
+  transform: scale(0.97);
+}
+
+/* BOOKING SECTION ENTRY */
+
+@keyframes premiumSectionReveal {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.premium-room-section,
+.premium-checkout-grid,
+.premium-final-summary {
+  animation: premiumSectionReveal 0.5s ease both;
+}
+
+/* ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .luxury-room-card,
+  .luxury-slide-track,
+  .luxury-modal-image,
+  .luxury-gallery-window,
+  .premium-room-section,
+  .premium-checkout-grid,
+  .premium-final-summary {
+    animation: none !important;
+    transition: none !important;
+  }
+
+  .luxury-book-button::before {
+    display: none;
+  }
+
+}
+
+/* END OF PREMIUM ANIMATIONS */
